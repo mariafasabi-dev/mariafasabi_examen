@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario Semestral</title>
+    <style>
+   
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #ffffff;
+        }
+
+        h1 {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 25px;
+        }
+
+       
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        th, td {
+            border: 1px solid #7a7a7a;
+            padding: 12px 10px;
+            text-align: left;
+            vertical-align: middle;
+            font-size: 16px;
+            height: 40px;
+        }
+
+       
+        thead th:not(:first-child) {
+            width: 16%;
+        }
+
+        
+        .matematicas {
+            background-color: #ff0000; 
+        }
+
+        .lengua {
+            background-color: #8b2525; 
+            color: #000000;
+        }
+
+        .informatica {
+            background-color: #ffff00; 
+            color: #000000;
+        }
+
+        .efisica {
+            background-color: #ffb6c1; 
+            color: #000000;
+        }
+
+        .recreo {
+            background-color: #008000; 
+            color: #000000;
+        }
+
+        
+        .musica {
+            background-color: #ffffff;
+        }
+        
+        .ingles {
+            background-color: #ffffff;
+        }
+
+        .valenciano {
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Horario Semestral</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Horas</th>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>8:00-9:00</td>
+                <td class="matematicas" rowspan="2">Matemáticas</td>
+                <td class="lengua">Lengua</td>
+                <td class="musica">Música</td>
+                <td></td>
+                <td class="matematicas" rowspan="2">Matemáticas</td>
+            </tr>
+            <tr>
+                <td>9:00-10:00</td>
+                <td class="ingles">Inglés</td>
+                <td class="ingles">Inglés</td>
+                <td class="efisica">E.Fisica</td>
+            </tr>
+            <tr>
+                <td>10:00-10:30</td>
+                <td class="recreo" colspan="5">Recreo</td>
+            </tr>
+            <tr>
+                <td>10:30-11:30</td>
+                <td class="efisica">E.Fisica</td>
+                <td class="valenciano">Valenciano</td>
+                <td class="lengua" rowspan="2">Lengua</td>
+                <td class="informatica">Informática</td>
+                <td class="ingles">Inglés</td>
+            </tr>
+            <tr>
+                <td>12:30-13:30</td>
+                <td class="musica">Música</td>
+                <td class="efisica">E.Fisica</td>
+                <td class="matematicas" rowspan="2">Matemáticas</td>
+                <td class="informatica">Informática</td>
+            </tr>
+            <tr>
+                <td>13:30-14:30</td>
+                <td></td>
+                <td class="informatica">Informática</td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
